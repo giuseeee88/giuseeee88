@@ -48,7 +48,7 @@ Currentyl, I'm studying web technologieb: frontend and backend frameworks, npm l
 
 ## 📊 GitHub stats
 <div align="center"">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=giuseeee88&theme=github&area=true&radius=8"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=giuseeee88&theme=github&area=true&radius=10"/>
   <br/>
   <img src="resources//snake.svg"/>
 </div>
