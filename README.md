@@ -5,7 +5,7 @@ Software engineering, Theoretical computer science, AI, Web technologies, post-q
 Currentyl, I'm studying web technologieb: frontend and backend frameworks, npm libraries, in particular React.JS<br/>
 
 ## 📌 Contacts
-![Email](https://img.shields.io/badge/gmail-%23E34F26.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:giuseppecaut57@gmail.com)
+<a href="mailto:giuseppecaut57@gmail.com"><img src="https://img.shields.io/badge/gmail-%23E34F26.svg?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 ## 💼 Main skills
 ### 💻 Languages
