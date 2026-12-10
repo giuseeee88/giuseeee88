@@ -1,8 +1,8 @@
 ## 💫 My interests
 ### 🔭 Research interests
-Software engineering, Theoretical computer science, AI, Web technologies, post-quantum cryptography, math<br/>
+Software engineering, Theoretical computer science, AI, Web technologies, math<br/>
 ### 🌱 Study
-Currentyl, I'm studying web technologieb: frontend and backend frameworks, npm libraries, in particular React.JS<br/>
+Currently, I'm studying web technologies: frontend and backend frameworks, npm libraries, in particular React JS<br/>
 
 ## 📌 Contacts
 <a href="mailto:giuseppecaut57@gmail.com"><img src="https://img.shields.io/badge/gmail-%23E34F26.svg?style=for-the-badge&logo=gmail&logoColor=white"></a>
